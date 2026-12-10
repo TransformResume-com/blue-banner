@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/blue-banner?ref=github)
 
-![Blue Banner template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a212f7-a288-7517-935d-502346a6449b/1796160758499.webp)
+![Blue Banner](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a212f7-a288-7517-935d-502346a6449b/1796160758499.webp)
 
 [Download the sample PDF](blue-banner.pdf)
 
